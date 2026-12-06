@@ -2,62 +2,35 @@
 
 # Mohammed Ayman
 
-Software Engineer | Frontend Specialist (React, Next.js, and TypeScript).
+Front-end Developer · React & Next.js
 
-Building scalable, high-performance web applications with a strong focus on user experience, clean architecture, and modern web technologies.
+📍 Cairo, Egypt · 🌍 Open to remote
 
 </div>
 
 ---
 
-##  About Me
+### 👋 About
 
-I'm a Computer Science graduate passionate about building modern web applications that balance performance, scalability, and great user experiences.
+I build fast, clean web applications with React, Next.js and TypeScript, with a focus on performance, SEO and a smooth user experience. I'm comfortable working across the stack, from the database to the UI.
 
-My primary focus is frontend engineering, while maintaining a solid understanding of backend systems, databases, and application architecture.
+### 🎓 Education
 
----
+B.Sc. in Computer Science & Artificial Intelligence
+Benha University, Faculty of Computers and Artificial Intelligence (2022 – 2026)
 
-##  Tech Stack
+### 💼 What I do
 
-### Frontend
+- ⚡ Optimize performance and Core Web Vitals
+- 🔍 Improve SEO and internationalization
+- 🧩 Build full-stack features with Prisma, PostgreSQL and Stripe
+- 🔐 Design secure authentication and booking flows
 
-- React.js
-- Next.js
-- TypeScript
-- JavaScript (ES6+)
-- Redux Toolkit
-- TanStack Query
+### 🛠 Stack
 
-### UI & Styling
+`TypeScript` `React` `Next.js` `Tailwind CSS` `shadcn/ui` `Framer Motion` `Redux Toolkit` `TanStack Query` `Prisma` `PostgreSQL` `Supabase` `Zod` `Stripe`
 
-- Tailwind CSS
-- Styled Components
-- shadcn/ui
-- Framer Motion
+### 📫 Contact
 
-### Backend & Database
-
-- Prisma ORM
-- PostgreSQL
-- Supabase
-- Zod
-- Stripe Integration
-
-### Tools
-
-- Git
-- GitHub
-- Postman
-- ESLint
-- Prettier
-
----
-
-##  Current Focus
-
-- Frontend Architecture
-- Performance Optimization
-- Advanced React Patterns
-- Scalable Web Applications
-
+✉️ mohammedayman2534@gmail.com
+🐙 [GitHub](https://github.com/m7medA)
